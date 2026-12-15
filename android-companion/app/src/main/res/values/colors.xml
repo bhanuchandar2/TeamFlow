@@ -1,0 +1,13 @@
+<resources>
+    <color name="brand_primary">#4F46E5</color>
+    <color name="brand_primary_dark">#4338CA</color>
+    <color name="surface_bg">#F8FAFC</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="error_text">#B91C1C</color>
+    <color name="error_bg">#FEF2F2</color>
+    <color name="success_text">#047857</color>
+    <color name="success_bg">#ECFDF5</color>
+    <color name="warning_text">#B45309</color>
+    <color name="warning_bg">#FFFBEB</color>
+</resources>
